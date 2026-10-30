@@ -34,3 +34,23 @@ intermediate steps.
 Julio's review; repository work alone does not authorise Wiki publication. -->
 
 ---
+
+
+
+
+
+## Learning objectives
+
+1. Recognise the composition operation and choose consistent coordinates.
+2. Distinguish mathematical equality, numerical representation and model
+   assumptions.
+3. Compare an Alpha proposal with a competent baseline.
+4. Check the example, its domains and its limitations.
+
+The reading sequence is **situation → recognition → assumptions → steps →
+example → checks and limitations**. Familiarity with logarithms,
+functions and basic Python is assumed.
+
+
+
+
